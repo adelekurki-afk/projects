@@ -1,0 +1,6 @@
+# Licensed n8n Baumer fonts. Install locally, never commit.
+**/assets/fonts/
+*.woff2
+*.woff
+*.otf
+*.ttf
